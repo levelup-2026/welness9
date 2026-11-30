@@ -44,7 +44,7 @@ function App() {
               </Helmet>
               <Header />
               <main className="contact-page">
-                <h1>Contact Banana Health – Get in Touch With Our Team</h1>
+                <h1>Get in Touch With Us</h1>
                 <p>
                   Have questions or need medical support? Contact the Banana Health care team today through our online contact form.
                   We are dedicated to assisting you promptly.
