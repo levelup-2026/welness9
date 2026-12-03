@@ -1,6 +1,5 @@
 import { Helmet } from 'react-helmet-async';
 import React, { useEffect } from 'react';
-import { createPortal } from 'react-dom';
 import Header from '../components/Header';
 import HeroSection from '../components/HeroSection';
 import CardsSection from '../components/CardsSection';
@@ -17,26 +16,7 @@ import Footer from '../components/Footer';
 
 import TrustedBanner from '../components/TrustedBanner';
 
-const HomePage = () => {
-  // Enable smooth scrolling
-  useEffect(() => {
-    document.documentElement.style.scrollBehavior = 'smooth';
-
-    return () => {
-      document.documentElement.style.scrollBehavior = 'auto';
-    };
-  }, []);
-
-  return (
-    <div className="homepage">
-      <Helmet>
-        <title>Sexual Health Solutions | Natural ED &amp; PE | Banana Health</title>
-        <meta name="description" content="Overcome ED &amp; PE naturally in India with private, personalized guidance. No pills or pumps. Book your consultation today." />
-        <link rel="canonical" href="https://www.banana.health/" />
-      </Helmet>
-      {createPortal(
-        <script type="application/ld+json">{`
-{
+const homePageSchema = `{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -72,10 +52,40 @@ const HomePage = () => {
       ]
     }
   ]
-}
-`}</script>,
-        document.head
-      )}
+}`;
+
+const HomePage = () => {
+  // Enable smooth scrolling
+  useEffect(() => {
+    document.documentElement.style.scrollBehavior = 'smooth';
+
+    return () => {
+      document.documentElement.style.scrollBehavior = 'auto';
+    };
+  }, []);
+
+  useEffect(() => {
+    const schemaId = 'banana-health-home-schema';
+    let schemaScript = document.getElementById(schemaId);
+
+    if (!schemaScript) {
+      schemaScript = document.createElement('script');
+      schemaScript.id = schemaId;
+      schemaScript.type = 'application/ld+json';
+      schemaScript.textContent = homePageSchema;
+      document.head.appendChild(schemaScript);
+    }
+
+    return () => schemaScript.remove();
+  }, []);
+
+  return (
+    <div className="homepage">
+      <Helmet>
+        <title>Sexual Health Solutions | Natural ED &amp; PE | Banana Health</title>
+        <meta name="description" content="Overcome ED &amp; PE naturally in India with private, personalized guidance. No pills or pumps. Book your consultation today." />
+        <link rel="canonical" href="https://www.banana.health/" />
+      </Helmet>
       <Header />
       <HeroSection />
       <TrustedBanner />
