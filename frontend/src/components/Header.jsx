@@ -78,7 +78,7 @@ const Header = () => {
             <Link to="/" className="nav-link">Home</Link>
             <Link to="/our-approach" className="nav-link">Our Approach</Link>
             <Link to="/about-us" className="nav-link">About Us</Link>
-            <a href="https://www.banana.health/contact-form" className="nav-link">Contact Us</a>
+            <a href="/contact-form" className="nav-link">Contact Us</a>
           </nav>
 
           {/* Desktop Social Icons */}
@@ -154,7 +154,7 @@ const Header = () => {
           <Link to="/about-us" className="mobile-nav-link" onClick={closeMobileMenu}>
             About Us
           </Link>
-          <a href="https://www.banana.health/contact-form" className="mobile-nav-link" onClick={closeMobileMenu}>
+          <a href="/contact-form" className="mobile-nav-link" onClick={closeMobileMenu}>
             Contact Us
           </a>
 
