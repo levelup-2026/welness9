@@ -7,10 +7,14 @@
   "installCommand": "cd frontend && npm install --legacy-peer-deps",
   "framework": null,
   "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/index.html"
-    }
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/our-approach", "destination": "/our-approach/index.html" },
+    { "source": "/about-us", "destination": "/about-us/index.html" },
+    { "source": "/confidentiality", "destination": "/confidentiality/index.html" },
+    { "source": "/contact-form", "destination": "/contact-form/index.html" },
+    { "source": "/refund-policy", "destination": "/refund-policy/index.html" },
+    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
+    { "source": "/terms-conditions", "destination": "/terms-conditions/index.html" }
   ],
   "headers": [
     {
