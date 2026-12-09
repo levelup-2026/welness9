@@ -77,3 +77,9 @@ img {
   max-width: 65ch;
   line-height: 1.6;
 }
+
+.contact-form-embed {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+}

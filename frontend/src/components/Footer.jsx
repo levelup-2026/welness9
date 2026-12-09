@@ -57,7 +57,7 @@ const Footer = () => {
                 
                 <li><Link to="/our-approach">Our Approach</Link></li>
                 <li><Link to="/about-us">About Us</Link></li>
-                <li><a href="https://www.banana.health/contact-form">Contact Us</a></li>
+                <li><a href="/contact-form">Contact Us</a></li>
               </ul>
             </div>
 

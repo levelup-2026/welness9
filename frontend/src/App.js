@@ -22,6 +22,39 @@ function ScrollToTop() {
   return null;
 }
 
+function ContactFormEmbed() {
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.src = 'https://api.banana.health/js/form_embed.js';
+    document.body.appendChild(script);
+    return () => script.remove();
+  }, []);
+
+  return (
+    <div className="contact-form-embed">
+      <iframe
+        src="https://api.banana.health/widget/form/F7lvsWn2jOPii1ECCA5G"
+        style={{ width: '100%', height: 434, border: 'none', borderRadius: 8 }}
+        id="inline-F7lvsWn2jOPii1ECCA5G"
+        data-layout="{'id':'INLINE'}"
+        data-trigger-type="alwaysShow"
+        data-trigger-value=""
+        data-activation-type="alwaysActivated"
+        data-activation-value=""
+        data-deactivation-type="neverDeactivate"
+        data-deactivation-value=""
+        data-form-name="Banana Wellness Contact Form"
+        data-height="434"
+        data-layout-iframe-id="inline-F7lvsWn2jOPii1ECCA5G"
+        data-form-id="F7lvsWn2jOPii1ECCA5G"
+        data-cookie-consent="true"
+        data-cookie-consent-provider="auto"
+        title="Banana Wellness Contact Form"
+      />
+    </div>
+  );
+}
+
 function App() {
   return (
     <div className="App">
@@ -39,7 +72,7 @@ function App() {
             <>
               <Helmet>
                 <title>Contact Us | Banana Health</title>
-                <meta name="description" content="Have questions or need medical support? Contact the Banana Health care team today through our online contact form. We are dedicated to assisting you promptly." />
+                <meta name="description" content="Have questions or need support? Contact the Banana Health team today through our online contact form. We are dedicated to assisting you promptly." />
                 <link rel="canonical" href="https://www.banana.health/contact-form" />
               </Helmet>
               <Header />
@@ -49,6 +82,7 @@ function App() {
                   Have questions or need medical support? Contact the Banana Health care team today through our online contact form.
                   We are dedicated to assisting you promptly.
                 </p>
+                <ContactFormEmbed />
               </main>
               <Footer />
             </>
