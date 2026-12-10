@@ -59,8 +59,8 @@ const AboutUs = () => {
               <div className="founder-image-decoration"></div>
               <div className="founder-image-card">
                 <img 
-                  src={`${process.env.PUBLIC_URL}/founders-full.jpg`} 
-                  alt="Yash Vardhan Swami & Chetan Arora - Founders" 
+                  src={`${process.env.PUBLIC_URL}/founders-full.webp`} 
+                  alt="Banana Health founders portrait" 
                   className="founder-photo"
                   onError={(e) => {
                     e.target.style.display = 'none';
@@ -155,8 +155,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/cosmopolitian.jpg`}
-                    alt="Cosmopolitan"
+                    src={`${process.env.PUBLIC_URL}/cosmopolitian.webp`}
+                    alt="Cosmopolitan logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -189,8 +189,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/indiatoday.jpg`}
-                    alt="India Today"
+                    src={`${process.env.PUBLIC_URL}/indiatoday.webp`}
+                    alt="India Today logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -222,8 +222,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/TOI.jpg`}
-                    alt="Times of India"
+                    src={`${process.env.PUBLIC_URL}/TOI.webp`}
+                    alt="Times of India logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -256,8 +256,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/MIDDAY.jpg`}
-                    alt="Mid-Day"
+                    src={`${process.env.PUBLIC_URL}/MIDDAY.webp`}
+                    alt="Mid-Day logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -290,8 +290,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/REDBULL.jpg`}
-                    alt="Red Bull"
+                    src={`${process.env.PUBLIC_URL}/REDBULL.webp`}
+                    alt="Red Bull logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -324,8 +324,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/DNA.jpg`}
-                    alt="DNA India"
+                    src={`${process.env.PUBLIC_URL}/DNA.webp`}
+                    alt="DNA India logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -358,8 +358,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/PIONEER.jpg`}
-                    alt="The Pioneer"
+                    src={`${process.env.PUBLIC_URL}/PIONEER.webp`}
+                    alt="The Pioneer logo"
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -392,8 +392,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/cosmopolitian.jpg`}
-                    alt="Cosmopolitan"
+                    src={`${process.env.PUBLIC_URL}/cosmopolitian.webp`}
+                    alt="Cosmopolitan logo"
                     className="article-publisher-image"
                   />
                 </div>
@@ -420,8 +420,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/indiatoday.jpg`}
-                    alt="India Today"
+                    src={`${process.env.PUBLIC_URL}/indiatoday.webp`}
+                    alt="India Today logo"
                     className="article-publisher-image"
                   />
                 </div>
@@ -448,8 +448,8 @@ const AboutUs = () => {
               >
                 <div className="article-image-header">
                   <img 
-                    src={`${process.env.PUBLIC_URL}/TOI.jpg`}
-                    alt="Times of India"
+                    src={`${process.env.PUBLIC_URL}/TOI.webp`}
+                    alt="Times of India logo"
                     className="article-publisher-image"
                   />
                 </div>
