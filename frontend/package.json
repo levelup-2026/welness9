@@ -66,6 +66,7 @@
     "postinstall": "echo 'Dependencies installed successfully'"
   },
   "reactSnap": {
+    "include": ["/", "/404.html"],
     "puppeteerArgs": ["--no-sandbox", "--disable-setuid-sandbox"]
   },
   "browserslist": {

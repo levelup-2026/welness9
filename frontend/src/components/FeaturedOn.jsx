@@ -85,7 +85,7 @@ const FeaturedOn = () => {
       date: 'June 2021',
       url: 'https://www.cosmopolitan.in/life/features/story/watch-out-these-food-triggers-can-make-you-overeat-663741-2021-06-25',
       publisher: 'Cosmopolitan',
-      image: mediaLogoPath('cosmopolitian.jpg')
+      image: mediaLogoPath('cosmopolitian.webp')
     },
     {
       name: 'India Today',
@@ -94,7 +94,7 @@ const FeaturedOn = () => {
       date: 'December 2022',
       url: 'https://www.indiatoday.in/impact-feature/story/meet-10-leaders-who-make-india-a-global-bright-spot-2309980-2022-12-16',
       publisher: 'India Today',
-      image: mediaLogoPath('indiatoday.jpg')
+      image: mediaLogoPath('indiatoday.webp')
     },
     {
       name: 'Times of India',
@@ -103,7 +103,7 @@ const FeaturedOn = () => {
       date: 'December 2021',
       url: 'https://timesofindia.indiatimes.com/life-style/health-fitness/weight-loss/weight-loss-story-i-did-cardio-and-weight-training-5-days-to-lose-44-kilos/photostory/87607509.cms?from=mdr',
       publisher: 'Times of India',
-      image: mediaLogoPath('TOI.jpg')
+      image: mediaLogoPath('TOI.webp')
     },
 
     {
@@ -113,7 +113,7 @@ const FeaturedOn = () => {
       date: '2023',
       url: 'https://www.redbull.com/in-en/nutrition-tips-to-achieve-fitness-goals',
       publisher: 'Red Bull',
-      image: mediaLogoPath('REDBULL.jpg')
+      image: mediaLogoPath('REDBULL.webp')
     },
     {
       name: 'DNA India',
@@ -122,7 +122,8 @@ const FeaturedOn = () => {
       date: 'April 2021',
       url: 'https://www.dnaindia.com/lifestyle/report-real-body-positivity-is-misunderstood-celebrity-fitness-coach-yash-vardhan-swami-2842993',
       publisher: 'DNA',
-      image: mediaLogoPath('DNA.jpg')
+      imageAlt: 'DNA India logo',
+      image: mediaLogoPath('DNA.webp')
     },
     {
       name: 'The Pioneer',
@@ -131,7 +132,7 @@ const FeaturedOn = () => {
       date: 'May 2022',
       url: 'https://www.dailypioneer.com/2022/vivacity/inch-away.html',
       publisher: 'The Pioneer',
-      image: mediaLogoPath('PIONEER.jpg')
+      image: mediaLogoPath('PIONEER.webp')
     },
     {
       name: 'Mid-Day',
@@ -140,7 +141,7 @@ const FeaturedOn = () => {
       date: 'May 2019',
       url: 'https://www.mid-day.com/entertainment/bollywood-news/article/yash-vardhan-swami-takes-fitness-and-entrepreneurship-to-next-level-21197158',
       publisher: 'Mid-Day',
-      image: mediaLogoPath('MIDDAY.jpg')
+      image: mediaLogoPath('MIDDAY.webp')
     },
     {
       name: 'United News of India',
@@ -199,7 +200,7 @@ const FeaturedOn = () => {
                 {feature.image ? (
                   <img
                     src={feature.image}
-                    alt={`${feature.publisher} logo`}
+                    alt={feature.imageAlt ?? `${feature.publisher} logo`}
                     className="spotlight-image"
                     loading="lazy"
                   />

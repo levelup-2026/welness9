@@ -19,8 +19,8 @@ const CardsSection = () => {
           </div>
           <div className="card-image">
             <img 
-              src="/hero1.png" 
-              alt="Founder Yash Vardhan coaching session" 
+              src="/hero1.webp" 
+              alt="Banana Health homepage hero image" 
               className="card-img"
               loading="lazy"
             />

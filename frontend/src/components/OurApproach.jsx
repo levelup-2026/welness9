@@ -17,7 +17,8 @@ const OurApproach = () => {
       title: 'Erection Nutrition Protocol',
       description: 'Customizing your diet based on hormone studies to optimize blood flow and testosterone—a permanent lifestyle shift, not a diet.',
       icon: Utensils,
-      image: '/NUTRITION.jpg'
+      image: '/NUTRITION.webp',
+      imageAlt: 'Nutrition approach photo'
     },
     {
       number: '03',
@@ -99,7 +100,7 @@ const OurApproach = () => {
                 </div>
                 <div className="pillar-image-side">
                   <div className="pillar-image-container">
-                    <img src={pillar.image} alt={pillar.title} className="pillar-image" />
+                    <img src={pillar.image} alt={pillar.imageAlt ?? pillar.title} className="pillar-image" />
                   </div>
                 </div>
               </div>
@@ -114,8 +115,8 @@ const OurApproach = () => {
               <LogoMark className="vision-logo-mark" />
             </div>
             <img
-              src="/_DSC1103(1).jpg"
-              alt="Our Vision - The Future We Are Creating"
+              src="/_DSC1103(1).webp"
+              alt="Banana Health approach feature photo"
               className="vision-hero-image"
             />
           </div>

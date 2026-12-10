@@ -55,7 +55,8 @@ img {
     display: block;
 }
 
-.contact-page {
+.contact-page,
+.not-found-page {
   min-height: 100vh;
   min-height: 100svh;
   display: flex;
@@ -67,13 +68,15 @@ img {
   text-align: center;
 }
 
-.contact-page h1 {
+.contact-page h1,
+.not-found-page h1 {
   font-size: clamp(1.75rem, 5vw, 2.5rem);
   font-weight: 700;
   line-height: 1.2;
 }
 
-.contact-page p {
+.contact-page p,
+.not-found-page p {
   max-width: 65ch;
   line-height: 1.6;
 }
@@ -82,4 +85,17 @@ img {
   width: 100%;
   max-width: 640px;
   margin-inline: auto;
+}
+
+.not-found-home {
+  margin-top: 8px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  background: #1f2937;
+  color: #fff;
+  font-weight: 600;
+}
+
+.not-found-home:hover {
+  background: #374151;
 }
