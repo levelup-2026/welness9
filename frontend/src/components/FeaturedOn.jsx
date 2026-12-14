@@ -1,4 +1,5 @@
 import React from 'react';
+import pressImageAlts from './pressImageAlts';
 import './FeaturedOn.css';
 
 const mediaLogoPath = (fileName) => `${process.env.PUBLIC_URL || ''}/${fileName}`;
@@ -85,6 +86,7 @@ const FeaturedOn = () => {
       date: 'June 2021',
       url: 'https://www.cosmopolitan.in/life/features/story/watch-out-these-food-triggers-can-make-you-overeat-663741-2021-06-25',
       publisher: 'Cosmopolitan',
+      imageAlt: pressImageAlts.cosmopolitian,
       image: mediaLogoPath('cosmopolitian.webp')
     },
     {
@@ -94,6 +96,7 @@ const FeaturedOn = () => {
       date: 'December 2022',
       url: 'https://www.indiatoday.in/impact-feature/story/meet-10-leaders-who-make-india-a-global-bright-spot-2309980-2022-12-16',
       publisher: 'India Today',
+      imageAlt: pressImageAlts.indiatoday,
       image: mediaLogoPath('indiatoday.webp')
     },
     {
@@ -103,6 +106,7 @@ const FeaturedOn = () => {
       date: 'December 2021',
       url: 'https://timesofindia.indiatimes.com/life-style/health-fitness/weight-loss/weight-loss-story-i-did-cardio-and-weight-training-5-days-to-lose-44-kilos/photostory/87607509.cms?from=mdr',
       publisher: 'Times of India',
+      imageAlt: pressImageAlts.TOI,
       image: mediaLogoPath('TOI.webp')
     },
 
@@ -113,6 +117,7 @@ const FeaturedOn = () => {
       date: '2023',
       url: 'https://www.redbull.com/in-en/nutrition-tips-to-achieve-fitness-goals',
       publisher: 'Red Bull',
+      imageAlt: pressImageAlts.REDBULL,
       image: mediaLogoPath('REDBULL.webp')
     },
     {
@@ -122,7 +127,7 @@ const FeaturedOn = () => {
       date: 'April 2021',
       url: 'https://www.dnaindia.com/lifestyle/report-real-body-positivity-is-misunderstood-celebrity-fitness-coach-yash-vardhan-swami-2842993',
       publisher: 'DNA',
-      imageAlt: 'DNA India logo',
+      imageAlt: pressImageAlts.DNA,
       image: mediaLogoPath('DNA.webp')
     },
     {
@@ -132,6 +137,7 @@ const FeaturedOn = () => {
       date: 'May 2022',
       url: 'https://www.dailypioneer.com/2022/vivacity/inch-away.html',
       publisher: 'The Pioneer',
+      imageAlt: pressImageAlts.PIONEER,
       image: mediaLogoPath('PIONEER.webp')
     },
     {
@@ -141,6 +147,7 @@ const FeaturedOn = () => {
       date: 'May 2019',
       url: 'https://www.mid-day.com/entertainment/bollywood-news/article/yash-vardhan-swami-takes-fitness-and-entrepreneurship-to-next-level-21197158',
       publisher: 'Mid-Day',
+      imageAlt: pressImageAlts.MIDDAY,
       image: mediaLogoPath('MIDDAY.webp')
     },
     {

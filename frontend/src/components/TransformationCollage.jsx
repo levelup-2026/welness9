@@ -38,7 +38,7 @@ const TransformationCollage = () => {
           <div className="main-character-wrapper">
             <img 
               src="/realprogress.webp"
-              alt="Successful man showing results" 
+              alt="Man in a grey t-shirt smiling and giving two thumbs up"
               className="main-character-img"
               loading="lazy"
             />

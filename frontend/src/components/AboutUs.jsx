@@ -1,4 +1,5 @@
 import React from 'react';
+import pressImageAlts from './pressImageAlts';
 import { Target, Users, Shield, Heart, Sparkles, TrendingUp, MessageSquare, Clock, Leaf, Headset, FlaskConical, MessageCircle, ShieldCheck, Sprout, Mail, Phone } from 'lucide-react';
 import LogoMark from './LogoMark';
 import './AboutUs.css';
@@ -60,7 +61,7 @@ const AboutUs = () => {
               <div className="founder-image-card">
                 <img 
                   src={`${process.env.PUBLIC_URL}/founders-full.webp`} 
-                  alt="Banana Health founders portrait" 
+                  alt="Man in a grey t-shirt giving two thumbs up against a grey background"
                   className="founder-photo"
                   onError={(e) => {
                     e.target.style.display = 'none';
@@ -156,7 +157,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/cosmopolitian.webp`}
-                    alt="Cosmopolitan logo"
+                    alt={pressImageAlts.cosmopolitian}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -190,7 +191,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/indiatoday.webp`}
-                    alt="India Today logo"
+                    alt={pressImageAlts.indiatoday}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -223,7 +224,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/TOI.webp`}
-                    alt="Times of India logo"
+                    alt={pressImageAlts.TOI}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -257,7 +258,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/MIDDAY.webp`}
-                    alt="Mid-Day logo"
+                    alt={pressImageAlts.MIDDAY}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -291,7 +292,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/REDBULL.webp`}
-                    alt="Red Bull logo"
+                    alt={pressImageAlts.REDBULL}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -325,7 +326,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/DNA.webp`}
-                    alt="DNA India logo"
+                    alt={pressImageAlts.DNA}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -359,7 +360,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/PIONEER.webp`}
-                    alt="The Pioneer logo"
+                    alt={pressImageAlts.PIONEER}
                     className="article-publisher-image"
                     onError={(e) => {
                       e.target.style.display = 'none';
@@ -393,7 +394,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/cosmopolitian.webp`}
-                    alt="Cosmopolitan logo"
+                    alt={pressImageAlts.cosmopolitian}
                     className="article-publisher-image"
                   />
                 </div>
@@ -421,7 +422,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/indiatoday.webp`}
-                    alt="India Today logo"
+                    alt={pressImageAlts.indiatoday}
                     className="article-publisher-image"
                   />
                 </div>
@@ -449,7 +450,7 @@ const AboutUs = () => {
                 <div className="article-image-header">
                   <img 
                     src={`${process.env.PUBLIC_URL}/TOI.webp`}
-                    alt="Times of India logo"
+                    alt={pressImageAlts.TOI}
                     className="article-publisher-image"
                   />
                 </div>

@@ -20,7 +20,7 @@ const CardsSection = () => {
           <div className="card-image">
             <img 
               src="/hero1.webp" 
-              alt="Banana Health homepage hero image" 
+              alt="Forbes India feature card showing Yash Vardhan Swami, nutritionist, health coach and fitness educator, in a dark blazer"
               className="card-img"
               loading="lazy"
             />

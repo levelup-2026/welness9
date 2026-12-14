@@ -86,8 +86,8 @@ const TransformationVision = () => {
             
             const imageAlts = [
               'Man flexing showing strength',
-              'Couple showing freedom and connection',
-              'Person hiking showing vitality and energy'
+              'Couple hugging closely and smiling with their eyes closed',
+              'Man in a grey t-shirt jogging outdoors in golden evening light'
             ];
 
             return (
