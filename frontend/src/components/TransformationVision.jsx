@@ -74,8 +74,8 @@ const TransformationVision = () => {
             // Map images to each card
             const cardImages = [
               `${process.env.PUBLIC_URL}/muscle transparent.png`,
-              `${process.env.PUBLIC_URL}/couple-transparent.png`,
-              `${process.env.PUBLIC_URL}/hiking-transparent.png`
+              `${process.env.PUBLIC_URL}/couple-transparent.webp`,
+              `${process.env.PUBLIC_URL}/hiking-transparent.webp`
             ];
             
             const backgroundImages = [
