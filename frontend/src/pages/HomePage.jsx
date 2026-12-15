@@ -64,21 +64,6 @@ const HomePage = () => {
     };
   }, []);
 
-  useEffect(() => {
-    const schemaId = 'banana-health-home-schema';
-    let schemaScript = document.getElementById(schemaId);
-
-    if (!schemaScript) {
-      schemaScript = document.createElement('script');
-      schemaScript.id = schemaId;
-      schemaScript.type = 'application/ld+json';
-      schemaScript.textContent = homePageSchema;
-      document.head.appendChild(schemaScript);
-    }
-
-    return () => schemaScript.remove();
-  }, []);
-
   return (
     <div className="homepage">
       <Helmet>
@@ -86,6 +71,7 @@ const HomePage = () => {
         <meta name="description" content="Overcome ED &amp; PE naturally in India with private, personalized guidance. No pills or pumps. Book your consultation today." />
         <link rel="canonical" href="https://www.banana.health/" />
       </Helmet>
+      <script id="banana-health-home-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: homePageSchema }} />
       <Header />
       <HeroSection />
       <TrustedBanner />

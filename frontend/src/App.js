@@ -55,7 +55,12 @@ function ContactFormEmbed() {
   );
 }
 
-function App() {
+function NotFound({ onNotFound, children }) {
+  onNotFound?.();
+  return children;
+}
+
+function App({ onNotFound }) {
   return (
     <div className="App">
       <ScrollToTop />
@@ -89,7 +94,7 @@ function App() {
           } />
         ))}
         <Route path="*" element={
-          <>
+          <NotFound onNotFound={onNotFound}>
             <Helmet>
               <title>404 | Banana Health</title>
               <meta name="robots" content="noindex" />
@@ -101,7 +106,7 @@ function App() {
               <Link className="not-found-home" to="/">Back to homepage</Link>
             </main>
             <Footer />
-          </>
+          </NotFound>
         } />
       </Routes>
     </div>
