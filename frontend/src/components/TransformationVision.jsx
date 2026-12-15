@@ -74,8 +74,8 @@ const TransformationVision = () => {
             // Map images to each card
             const cardImages = [
               `${process.env.PUBLIC_URL}/muscle transparent.png`,
-              `${process.env.PUBLIC_URL}/couple-transparent.png`,
-              `${process.env.PUBLIC_URL}/hiking-transparent.png`
+              `${process.env.PUBLIC_URL}/couple-transparent.webp`,
+              `${process.env.PUBLIC_URL}/hiking-transparent.webp`
             ];
             
             const backgroundImages = [
@@ -86,8 +86,8 @@ const TransformationVision = () => {
             
             const imageAlts = [
               'Man flexing showing strength',
-              'Couple showing freedom and connection',
-              'Person hiking showing vitality and energy'
+              'Couple hugging closely and smiling with their eyes closed',
+              'Man in a grey t-shirt jogging outdoors in golden evening light'
             ];
 
             return (

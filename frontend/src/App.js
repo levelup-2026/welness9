@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { Routes, Route, useLocation } from 'react-router-dom';
+import { Link, Routes, Route, useLocation } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import './App.css';
 import Header from './components/Header';
@@ -55,7 +55,12 @@ function ContactFormEmbed() {
   );
 }
 
-function App() {
+function NotFound({ onNotFound, children }) {
+  onNotFound?.();
+  return children;
+}
+
+function App({ onNotFound }) {
   return (
     <div className="App">
       <ScrollToTop />
@@ -88,6 +93,21 @@ function App() {
             </>
           } />
         ))}
+        <Route path="*" element={
+          <NotFound onNotFound={onNotFound}>
+            <Helmet>
+              <title>404 | Banana Health</title>
+              <meta name="robots" content="noindex" />
+            </Helmet>
+            <Header />
+            <main className="not-found-page">
+              <h1>Page not found</h1>
+              <p>The page you are looking for doesn't exist.</p>
+              <Link className="not-found-home" to="/">Back to homepage</Link>
+            </main>
+            <Footer />
+          </NotFound>
+        } />
       </Routes>
     </div>
   );

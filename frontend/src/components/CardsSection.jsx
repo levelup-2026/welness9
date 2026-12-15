@@ -19,8 +19,8 @@ const CardsSection = () => {
           </div>
           <div className="card-image">
             <img 
-              src="/hero1.png" 
-              alt="Founder Yash Vardhan coaching session" 
+              src="/hero1.webp" 
+              alt="Forbes India feature card showing Yash Vardhan Swami, nutritionist, health coach and fitness educator, in a dark blazer"
               className="card-img"
               loading="lazy"
             />

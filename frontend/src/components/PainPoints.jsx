@@ -6,7 +6,7 @@ const PainPoints = () => {
   const painPoints = [
     {
       id: 1,
-      image: `${process.env.PUBLIC_URL}/happy-couple.png`,
+      image: `${process.env.PUBLIC_URL}/happy-couple.webp`,
       icon: <Heart strokeWidth={2.5} />,
       title: "353 + MEN",
       subtitle: "'SAVED THEIR MARRIAGE' AND RELATIONSHIP",
@@ -14,7 +14,7 @@ const PainPoints = () => {
     },
     {
       id: 2,
-      image: `${process.env.PUBLIC_URL}/confident-man.png`,
+      image: `${process.env.PUBLIC_URL}/confident-man.webp`,
       icon: <Zap strokeWidth={2.5} />,
       title: "543 + MEN",
       subtitle: "REVERSED THEIR ERECTILE DYSFUNCTION",
