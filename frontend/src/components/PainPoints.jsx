@@ -26,7 +26,7 @@ const PainPoints = () => {
       icon: <Timer strokeWidth={2.5} />,
       title: "391 + MEN",
       subtitle: "FIXED THEIR PREMATURE EJACULATION",
-      alt: "Relaxed man in control"
+      alt: "Smiling man in a navy suit sitting in an armchair beside a window with a city skyline"
     }
   ];
 

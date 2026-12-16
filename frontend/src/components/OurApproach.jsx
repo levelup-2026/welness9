@@ -10,7 +10,8 @@ const OurApproach = () => {
       title: 'Primal Trigger Scan',
       description: 'Deep, customized analysis of hormones, mindset, and physical function to map the root cause.',
       icon: Scan,
-      image: '/TRIGGERSCAN.jpg'
+      image: '/TRIGGERSCAN.webp',
+      imageAlt: 'Glowing digital body scan of a human figure showing the spine and nerves, inside a clinic room'
     },
     {
       number: '02',
@@ -32,14 +33,16 @@ const OurApproach = () => {
       title: 'Performance Habit System',
       description: 'Coaching on critical routines: sleep, testosterone optimization, breathwork, and performance journaling for long-term control.',
       icon: Calendar,
-      image: '/PERFORMANCE.jpg'
+      image: '/PERFORMANCE.webp',
+      imageAlt: 'Open planner titled Performance Habit System listing sleep, testosterone optimization, breathwork and journaling, beside a tablet with a progress chart'
     },
     {
       number: '05',
       title: 'Support and Success System',
       description: 'Confidential, daily support and weekly course correction from your four expert coaches via a private group and on-demand check-ins.',
       icon: Users,
-      image: '/SUPPORT.jpg'
+      image: '/SUPPORT.webp',
+      imageAlt: 'Four colleagues at a meeting table in front of a screen titled Support and Success System'
     }
   ];
 
@@ -67,8 +70,8 @@ const OurApproach = () => {
             <div className="approach-image-container">
               <div className="approach-image-decoration" />
               <img
-                src="/APPROACH.jpg"
-                alt="A supportive consultation symbolizing leaving shame behind"
+                src="/APPROACH.webp"
+                alt="Man in a blue sweater talking with a woman taking notes in a calm consultation room"
                 className="approach-hero-image"
               />
             </div>
